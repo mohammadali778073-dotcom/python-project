@@ -1,0 +1,55 @@
+#resume 
+file from flask import Flask
+app = Flask(_name_)
+
+@app.route("/")
+def home():
+    return """
+    <h1>I am home page</h1>
+    <h2>I am running in flask</h2>
+    """
+
+@app.route("/about")
+def about():
+    return """
+    <h1>I am about page</h1>
+    <h2>I am running in flask</h2>
+    """
+
+@app.route("/resume")
+def resume():
+    return """
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Sanjay Resume</title>
+        <style>
+            body { font-family: Arial; background: #f5f7fa; padding: 20px; }
+            h1 { color: #333; }
+            .section { margin-bottom: 20px; }
+            .skill { background:#e3e9f1; padding:8px; display:inline-block; margin:5px; }
+        </style>
+    </head>
+    <body>
+
+        <h1>Sanjay Kumar</h1>
+        <p>📞 6299943151<br>📧 Sanjaykne79@gmail.com</p>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <span class="skill">C Programming</span>
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+        </div>
+
+        <div class="section">
+            <h2>Interests</h2>
+            <p>Music, Art</p>
+        </div>
+
+    </body>
+    </html>
+    """
+
+if _name_ == "_main_":
+    app.run(debug = True) 
